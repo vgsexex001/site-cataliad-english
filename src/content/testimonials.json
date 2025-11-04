@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "name": "Carlos Silva",
+    "role": "CEO",
+    "company": "Moda Express",
+    "avatar": "CS",
+    "rating": 5,
+    "text": "Cataliad transformed our e-commerce. Today we sell every day with predictability and profitability."
+  },
+  {
+    "id": 2,
+    "name": "Mariana Costa",
+    "role": "Head of Marketing",
+    "company": "TechSolutions",
+    "avatar": "MC",
+    "rating": 5,
+    "text": "Finally we have leads that actually close. The AI agent qualifies 24/7 and our team only talks to ready prospects."
+  },
+  {
+    "id": 3,
+    "name": "Roberto Mendes",
+    "role": "Founder",
+    "company": "Clínica Renova",
+    "avatar": "RM",
+    "rating": 5,
+    "text": "Our schedule is always full. The media investment pays for itself and there's still profit left over."
+  },
+  {
+    "id": 4,
+    "name": "Amanda Ferreira",
+    "role": "CMO",
+    "company": "EduPro",
+    "avatar": "AF",
+    "rating": 5,
+    "text": "We broke records in every launch. Cataliad's multi-channel strategy is impeccable."
+  },
+  {
+    "id": 5,
+    "name": "Lucas Oliveira",
+    "role": "Sales Director",
+    "company": "FitSupps",
+    "avatar": "LO",
+    "rating": 5,
+    "text": "We increased LTV by more than 150%. Our customers now buy for years, not just once."
+  }
+]

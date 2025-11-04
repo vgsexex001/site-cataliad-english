@@ -1,0 +1,104 @@
+[
+  {
+    "id": "case-1",
+    "client": "Fashion E-commerce",
+    "niche": "Fashion",
+    "objective": "Increase revenue while keeping CAC low",
+    "actions": [
+      "Complete Meta Ads campaign restructuring",
+      "UGC creatives implementation",
+      "Intelligent remarketing automation"
+    ],
+    "metrics": [
+      { "label": "ROAS", "value": "+82%", "highlight": true },
+      { "label": "CAC", "value": "-35%" },
+      { "label": "Revenue", "value": "+120% in 90 days", "highlight": true }
+    ],
+    "testimonial": "Cataliad transformed our marketing. Today we sell every day with predictability."
+  },
+  {
+    "id": "case-2",
+    "client": "B2B SaaS",
+    "niche": "Technology",
+    "objective": "Generate qualified leads for sales team",
+    "actions": [
+      "LinkedIn content strategy",
+      "Lead generation campaigns on Google Ads",
+      "AI agent implementation for qualification"
+    ],
+    "metrics": [
+      { "label": "MQL Leads", "value": "+240%" },
+      { "label": "Conversion Rate", "value": "+65%", "highlight": true },
+      { "label": "Cost per Lead", "value": "-42%" }
+    ],
+    "testimonial": "Finally we have leads that actually close. ROI was immediate."
+  },
+  {
+    "id": "case-3",
+    "client": "Aesthetics Clinic",
+    "niche": "Health",
+    "objective": "Increase appointments and average ticket",
+    "actions": [
+      "Regionalized campaigns on Meta Ads",
+      "Optimized landing pages creation",
+      "WhatsApp follow-up automation"
+    ],
+    "metrics": [
+      { "label": "Appointments", "value": "+180%" },
+      { "label": "Average Ticket", "value": "+45%", "highlight": true },
+      { "label": "Attendance Rate", "value": "+28%" }
+    ],
+    "testimonial": "Our schedule is always full and the investment pays for itself."
+  },
+  {
+    "id": "case-4",
+    "client": "Digital Products",
+    "niche": "Education",
+    "objective": "Scale launches with predictability",
+    "actions": [
+      "Complete automated sales funnel",
+      "Optimized email marketing sequences",
+      "Strategic multi-platform retargeting"
+    ],
+    "metrics": [
+      { "label": "Launch Revenue", "value": "$2.3M" },
+      { "label": "CPL", "value": "-58%", "highlight": true },
+      { "label": "Conversion Rate", "value": "+92%" }
+    ],
+    "testimonial": "We broke records in every launch after starting with Cataliad."
+  },
+  {
+    "id": "case-5",
+    "client": "Supplements E-commerce",
+    "niche": "Health",
+    "objective": "Increase customer recurrence and LTV",
+    "actions": [
+      "Subscription club implementation",
+      "Upsell and cross-sell strategy",
+      "Automated retention campaigns"
+    ],
+    "metrics": [
+      { "label": "LTV", "value": "+156%", "highlight": true },
+      { "label": "Recurrence Rate", "value": "+73%" },
+      { "label": "Churn", "value": "-41%" }
+    ],
+    "testimonial": "Our customers now buy for years, not just once."
+  },
+  {
+    "id": "case-6",
+    "client": "Language School",
+    "niche": "Education",
+    "objective": "Fill classes with qualified students",
+    "actions": [
+      "YouTube awareness campaigns",
+      "Automated conversion webinars",
+      "AI agent for 24/7 support"
+    ],
+    "metrics": [
+      { "label": "Enrollments", "value": "+210%" },
+      { "label": "CAC", "value": "-48%", "highlight": true },
+      { "label": "Retention Rate", "value": "+34%" }
+    ],
+    "testimonial": "All classes filled up before the start of classes. Amazing result!"
+  }
+]

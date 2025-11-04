@@ -1,0 +1,58 @@
+[
+  {
+    "id": "ecommerce",
+    "title": "E-commerce Performance",
+    "description": "Paid traffic that generates real sales, with ROAS above 4x.",
+    "bullets": [
+      "Meta and Google Ads campaign optimization",
+      "Continuous A/B testing of creatives and copy",
+      "Complete funnel analysis with real-time dashboards"
+    ],
+    "icon": "ShoppingCart"
+  },
+  {
+    "id": "leads",
+    "title": "Lead Generation",
+    "description": "Qualified leads for your sales team to close.",
+    "bullets": [
+      "Multi-channel strategies (Meta, Google, LinkedIn)",
+      "Nurturing automation with email and WhatsApp",
+      "AI lead scoring to prioritize conversions"
+    ],
+    "icon": "Users"
+  },
+  {
+    "id": "saas",
+    "title": "SaaS & App Development",
+    "description": "Complete development of scalable digital products with integrated AI.",
+    "bullets": [
+      "Web and Mobile development with modern stack",
+      "AI integration (assistants, automations, RAG)",
+      "Systems with login, dashboard and real APIs",
+      "Scalable infrastructure (Supabase, Vercel, Firebase)"
+    ],
+    "icon": "Cpu"
+  },
+  {
+    "id": "ugc",
+    "title": "Content & UGC",
+    "description": "Authentic creatives that convert and engage your audience.",
+    "bullets": [
+      "UGC production with selected creators",
+      "Complete content management for social media",
+      "Performance analysis and continuous optimization"
+    ],
+    "icon": "Video"
+  },
+  {
+    "id": "ai-agents",
+    "title": "AI Agents",
+    "description": "Intelligent automation to scale without increasing costs.",
+    "bullets": [
+      "24/7 automated support on WhatsApp",
+      "Lead qualification with conversational AI",
+      "Integration with CRM and sales tools"
+    ],
+    "icon": "Bot"
+  }
+]
